@@ -117,12 +117,6 @@ a {
   font-size: 13px;
 }
 
-.movie-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
-}
-
 .movie-card {
   min-height: 230px;
   display: grid;
@@ -136,6 +130,15 @@ a {
   box-shadow: 0 8px 30px rgba(31, 35, 48, 0.04);
 }
 
+.movie-card .ant-card-cover {
+  min-width: 0;
+}
+
+.movie-card .ant-card-body {
+  min-width: 0;
+  padding: 0;
+}
+
 .poster-wrap {
   position: relative;
   min-height: 198px;
@@ -145,6 +148,8 @@ a {
 }
 
 .poster {
+  width: 100%;
+  height: 100%;
   object-fit: cover;
 }
 
@@ -224,12 +229,6 @@ a {
 .state-error {
   border-color: #efb4b4;
   color: #9d4343;
-}
-
-@media (max-width: 900px) {
-  .movie-grid {
-    grid-template-columns: 1fr;
-  }
 }
 
 @media (max-width: 640px) {

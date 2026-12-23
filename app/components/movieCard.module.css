@@ -1,0 +1,83 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 451px);
+  gap: 20px;
+}
+
+.card {
+  width: 451px;
+  height: 279px;
+  display: grid;
+  grid-template-columns: 183px 268px;
+  overflow: hidden;
+  border: 1px solid #e8eaf0;
+  border-radius: 0;
+  background: #ffffff;
+  box-shadow: none;
+}
+
+.card :global(.ant-card-cover) {
+  width: 183px;
+  height: 279px;
+  overflow: hidden;
+}
+
+.card :global(.ant-card-body) {
+  width: 268px;
+  height: 279px;
+  padding: 22px 20px;
+}
+
+.poster {
+  position: relative;
+  width: 183px;
+  height: 279px;
+  background: #edeef3;
+}
+
+.image {
+  object-fit: cover;
+}
+
+.info h2 {
+  margin: 0 0 8px;
+  color: #20242d;
+  font-size: 20px;
+  line-height: 1.2;
+  font-weight: 500;
+}
+
+.info time {
+  display: block;
+  margin-bottom: 9px;
+  color: #969aa4;
+  font-size: 12px;
+}
+
+.genres {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 10px;
+}
+
+.genres :global(.ant-tag) {
+  margin: 0;
+  padding: 2px 7px;
+  border: 1px solid #e8eaf0;
+  border-radius: 2px;
+  background: #fafafa;
+  color: #6262a8;
+  font-size: 11px;
+  line-height: 16px;
+}
+
+.info p {
+  margin: 0;
+  color: #686d78;
+  font-size: 12px;
+  line-height: 1.75;
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 7;
+}
