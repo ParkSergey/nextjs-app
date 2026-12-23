@@ -5,8 +5,8 @@
 }
 
 .card {
-  width: 451px;
-  height: 279px;
+  width: 454px;
+  height: 281px;
   display: grid;
   grid-template-columns: 183px 268px;
   overflow: hidden;
@@ -14,6 +14,7 @@
   border-radius: 0;
   background: #ffffff;
   box-shadow: none;
+  margin: 34px 34px;
 }
 
 .card :global(.ant-card-cover) {
@@ -31,7 +32,7 @@
 .poster {
   position: relative;
   width: 183px;
-  height: 279px;
+  height: 271px;
   background: #edeef3;
 }
 
