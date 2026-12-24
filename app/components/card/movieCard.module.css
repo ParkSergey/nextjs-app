@@ -1,12 +1,6 @@
-.grid {
-  display: grid;
-  grid-template-columns: repeat(183, 1fr);
-  gap: 20px;
-}
-
 .card {
   width: 454px;
-  height: 281px;
+
   display: grid;
   grid-template-columns: 183px 268px;
   overflow: hidden;
@@ -15,17 +9,31 @@
   background: #ffffff;
   box-shadow: none;
 }
-
-.card :global(.ant-card-cover) {
-  width: 183px;
-  height: 279px;
-  overflow: hidden;
+.card.card {
+  border-radius: 0;
 }
 
-.card :global(.ant-card-body) {
+.card.card :global(.ant-card-cover) {
+  display: flex;
+  flex-direction: column;
+}
+
+.card.card :global(.ant-card-body) {
+  box-sizing: border-box;
+  overflow: hidden;
   width: 268px;
   height: 279px;
-  padding: 22px 20px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+}
+.info {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+}
+.info p {
+  -webkit-line-clamp: 5;
 }
 
 .poster {
@@ -79,9 +87,8 @@
   display: -webkit-box;
   overflow: hidden;
   -webkit-box-orient: vertical;
-  -webkit-line-clamp: 7;
+  -webkit-line-clamp: 5;
 }
 .rate {
-  width: 250px;
-  height: 46px;
+  flex-shrink: 0;
 }

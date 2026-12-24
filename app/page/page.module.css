@@ -2,7 +2,7 @@
   display: grid;
   grid-template-columns: repeat(2, 451px);
   gap: 20px;
-  padding: 34px;
+  padding: 0;
 }
 
 .loading {
