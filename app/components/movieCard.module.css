@@ -82,3 +82,7 @@
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 7;
 }
+.rate {
+  width: 250px;
+  height: 46px;
+}

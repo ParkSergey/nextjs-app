@@ -1,5 +1,5 @@
 'use client';
-import { Card, Tag } from 'antd';
+import { Card, Tag, Rate } from 'antd';
 import { format } from 'date-fns';
 import { IMAGE_URL, type Movie } from '@/app/library/tmdb';
 import { truncateText } from '@/app/library/truncate';
@@ -39,6 +39,9 @@ export default function MovieCard({ movie }: { movie: Movie }) {
           ))}
         </div>
         <p>{truncateText(movie.overview, 200)}</p>
+      </div>
+      <div className={styles.rate}>
+        <Rate size="small" allowHalf count={10} defaultValue={2.5} />
       </div>
     </Card>
   );
