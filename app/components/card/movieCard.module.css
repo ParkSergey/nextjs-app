@@ -1,6 +1,6 @@
 .grid {
   display: grid;
-  grid-template-columns: repeat(2, 451px);
+  grid-template-columns: repeat(183, 1fr);
   gap: 20px;
 }
 
@@ -14,7 +14,6 @@
   border-radius: 0;
   background: #ffffff;
   box-shadow: none;
-  margin: 34px 34px;
 }
 
 .card :global(.ant-card-cover) {
@@ -32,7 +31,7 @@
 .poster {
   position: relative;
   width: 183px;
-  height: 271px;
+  height: 100%;
   background: #edeef3;
 }
 

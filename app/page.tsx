@@ -1,17 +1,35 @@
-import MovieCard from './components/movieCard';
+import { Spin } from 'antd';
+import { connection } from 'next/server';
+import { Suspense } from 'react';
+import MovieCard from './components/card/movieCard';
 import { searchMovies } from './library/tmdb';
-import styles from './components/movieCard.module.css';
+import styles from './page/page.module.css';
 
-export default async function Home() {
+async function MovieGrid() {
+  await connection();
   const movies = await searchMovies('return');
 
   return (
+    <div className={styles.grid}>
+      {movies.map((movie) => (
+        <MovieCard key={movie.id} movie={movie} />
+      ))}
+    </div>
+  );
+}
+
+export default function Home() {
+  return (
     <main className="content">
-      <div className={styles.grid}>
-        {movies.map((movie) => (
-          <MovieCard key={movie.id} movie={movie} />
-        ))}
-      </div>
+      <Suspense
+        fallback={
+          <div className={styles.loading}>
+            <Spin size="large" />
+          </div>
+        }
+      >
+        <MovieGrid />
+      </Suspense>
     </main>
   );
 }
