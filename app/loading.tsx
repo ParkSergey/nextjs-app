@@ -6,9 +6,7 @@ export default function Loading() {
   return (
     <main className="page-shell">
       <section className="content">
-        <div className="state-message">
-          <Spin size="large" />
-        </div>
+        <div className="state-message"></div>
       </section>
     </main>
   );

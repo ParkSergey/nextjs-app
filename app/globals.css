@@ -278,3 +278,38 @@ a {
     font-size: 12px;
   }
 }
+
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 451px);
+  gap: 20px;
+  padding: 0;
+}
+
+.movie-loading .ant-spin {
+  display: grid;
+  place-items: center;
+  width: 100px;
+  height: 100px;
+}
+
+.movie-loading .ant-spin-dot {
+  width: 32px !important;
+  height: 32px !important;
+  animation: spin-loading 1s linear infinite;
+}
+
+.movie-loading .ant-spin-dot-item {
+  width: 13px !important;
+  height: 13px !important;
+  border-radius: 50%;
+  background: #1677ff !important;
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+@keyframes spin-loading {
+  to {
+    transform: rotate(360deg);
+  }
+}

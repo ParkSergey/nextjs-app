@@ -24,7 +24,7 @@ export async function searchMovies(query: string): Promise<Movie[]> {
           Authorization: `Bearer ${process.env.TMDB_API_KEY}`,
           accept: 'application/json',
         },
-      },
+      }
     );
 
     if (!response.ok) {

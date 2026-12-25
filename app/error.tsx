@@ -1,6 +1,6 @@
 'use client';
 
-import { Alert, Button } from 'antd';
+import { Alert } from 'antd';
 
 export default function Error({
   error,

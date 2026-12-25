@@ -1,12 +1,12 @@
 'use client';
 import { Card, Tag, Rate } from 'antd';
 import { format } from 'date-fns';
-import { IMAGE_URL, type Movie } from '@/app/library/tmdb';
-import { truncateText } from '@/app/library/truncate';
+import { IMAGE_URL, type Movie } from '@/lib/api/tmdb';
+import { truncateText } from '@/lib/utils/truncate';
 import Image from 'next/image';
 import styles from './movieCard.module.css';
 
-const Placeholder_Genres = ['Action', 'Drama'];
+const PLACEHOLDER_GENRES = ['Action', 'Drama'];
 
 export default function MovieCard({ movie }: { movie: Movie }) {
   const date = movie.release_date
@@ -34,7 +34,7 @@ export default function MovieCard({ movie }: { movie: Movie }) {
         <h2>{movie.title}</h2>
         <time>{date}</time>
         <div className={styles.genres}>
-          {Placeholder_Genres.map((genre) => (
+          {PLACEHOLDER_GENRES.map((genre) => (
             <Tag key={genre}>{genre}</Tag>
           ))}
         </div>
